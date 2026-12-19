@@ -31,6 +31,7 @@ ol li::marker {
   width: 100%;
   border-collapse: collapse;
   margin-bottom: 25px;
+  table-layout: fixed;
 }
 .equipment-table th,
 .equipment-table td {
@@ -43,6 +44,10 @@ ol li::marker {
 }
 .equipment-table tr:nth-child(even) {
   background-color: #eeeeee;
+}
+.equipment-table th:first-child,
+.equipment-table td:first-child {
+  width: 50%;
 }
 </style>
   <title>BYBK – Tabletop RPG</title>
@@ -198,9 +203,7 @@ ol li::marker {
 <p>
   <strong>Weapons</strong> and <strong>Armor gear</strong> can take any form and have any description appropriate for your Character. For the purposes of the game rules, they are divided into several categories that determine their mechanical properties.
 </p>
-  <h3>Weapons</h3>
-
-<table class="equipment-table">
+ <table class="equipment-table">
   <tr>
     <th>Type of Weapon</th>
     <th>Damage</th>

@@ -49,6 +49,10 @@ ol li::marker {
 .equipment-table td:first-child {
   width: 60%;
 }
+.cost-table th:first-child,
+.cost-table td:first-child {
+  width: 50%;
+}
 </style>
   <title>BYBK – Tabletop RPG</title>
 </head>
@@ -402,7 +406,7 @@ ol li::marker {
     <strong>Bend the Will.</strong> You can spend Life Force points to make an Opponent to act as an Ally. The cost is determined by the NPC Modifier, according to the table below. The Opponent remains your Ally until the end of the conflict or until you use this Skill again.
   </li>
 </ol>
-  <table class="equipment-table">
+  <table class="equipment-table cost-table">
   <tr>
     <th>NPC Modifier</th>
     <th>Cost</th>
@@ -417,5 +421,65 @@ ol li::marker {
   <tr><td>7</td><td>21</td></tr>
   <tr><td>8</td><td>24</td></tr>
 </table>
+  <ol start="5">
+  <li>
+    <strong>Summon Ally.</strong> You can spend Life Force points to summon an Ally. Their NPC Modifier is determined according to the table below. The ally remains with you until you dismiss them or use this Skill again.
+  </li>
+</ol>
+    <table class="equipment-table cost-table">
+  <tr>
+    <th>NPC Modifier</th>
+    <th>Cost</th>
+  </tr>
+  <tr><td>0</td><td>1</td></tr>
+  <tr><td>1</td><td>3</td></tr>
+  <tr><td>2</td><td>6</td></tr>
+  <tr><td>3</td><td>9</td></tr>
+  <tr><td>4</td><td>12</td></tr>
+  <tr><td>5</td><td>15</td></tr>
+  <tr><td>6</td><td>18</td></tr>
+  <tr><td>7</td><td>21</td></tr>
+  <tr><td>8</td><td>24</td></tr>
+</table>
+    <ol start="5">
+  <li>
+    <strong>Summon Followers.</strong> You can spend Life Force points to summon followers. Their NPC Modifier is 0, and the number of followers is determined according to the table below. The followers remain with you until you dismiss them or use this Skill again.
+  </li>
+</ol>
+      <table class="equipment-table cost-table">
+  <tr>
+    <th>Number</th>
+    <th>Cost</th>
+  </tr>
+  <tr><td>1</td><td>1</td></tr>
+  <tr><td>2</td><td>3</td></tr>
+  <tr><td>3</td><td>6</td></tr>
+  <tr><td>4</td><td>9</td></tr>
+  <tr><td>5</td><td>12</td></tr>
+  <tr><td>6</td><td>15</td></tr>
+  <tr><td>7</td><td>18</td></tr>
+  <tr><td>8</td><td>21</td></tr>
+  <tr><td>9</td><td>24</td></tr>
+</table>
+  <ol start="7">
+  <li>
+    <strong>Life Keeper.</strong> You can spend 1 Life Force point to restore 1d6 Life Force points to yourself or an ally.
+  </li>
+  <li>
+    <strong>Care for Your Own.</strong> During a rest, you and all your allies roll an additional 1d6.
+  </li>
+  <li>
+    <strong>Leadership.</strong> You can spend 1 Life Force point to prepare an ally. They gain 1 Armor until the end of the current round, and roll an additional 1d6 the next time they deal damage. This Skill can only be used once per combat.
+  </li>
+  <li>
+    <strong>Strategic Thinking.</strong> You can spend 1 Life Force point to swap the Advance and Reaction positions of all participants in the conflict at the beginning of a round. This Skill can only be used once per combat.
+  </li>
+  <li>
+    <strong>Second Chance.</strong> You can reroll the result of one 1d6 from any roll you make, but you must accept the new result.
+  </li>
+  <li>
+    <strong>Creative Ingenuity.</strong> You can craft Significant Items using whatever materials are at hand, without making a Check, as long as you have enough time to make them.
+  </li>
+</ol>
 </body>
 </html>
